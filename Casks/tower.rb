@@ -2,21 +2,21 @@
 cask "tower" do
   require_relative "../lib/private_strategy"
 
-  version "0.18.1"
+  version "0.18.2"
 
   on_macos do
-    sha256 "e627a43dafb20e2139cf8416bd4204429435a240892ecafdb5f30ba9c6cca008"
+    sha256 "43014a9b34f39a1ddf179fc02a8ba0a83e02661274eeec0885cfa1866cee4107"
     url "https://github.com/nimbox/tower/releases/download/v#{version}/tower_#{version}_darwin_all.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
   end
   on_linux do
     on_arm do
-      sha256 "f13370dd6b9ee8a1082c08c3fe2a1bdae898eb1470f4edd4e3fcb14a94b6cf1e"
+      sha256 "90e7abbae482d8accb348e6e69efe594eec98e13f2f2b58d88c2035279bfa92a"
       url "https://github.com/nimbox/tower/releases/download/v#{version}/tower_#{version}_linux_arm64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
     on_intel do
-      sha256 "61300ec53601a1cf46817ff7167fed1af8036379973ffb032dcff257c2669cda"
+      sha256 "1edbc9eacf6e27b4bf3c1fd69fc9dc69f14f7023f92bd7ec142b7ef94528ce1b"
       url "https://github.com/nimbox/tower/releases/download/v#{version}/tower_#{version}_linux_amd64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
