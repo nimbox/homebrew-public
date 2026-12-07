@@ -2,21 +2,21 @@
 cask "hermes" do
   require_relative "../lib/private_strategy"
 
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
-    sha256 "25324f13a4ab331cba8d3ec114e773d511d2ab3debb15d5a6b3f8b5257bf2b5d"
+    sha256 "11bdc123e5c93aa2529581c042325ab9144fa60cb2f4582f54bdbefece8b6c4d"
     url "https://github.com/nimbox/hermes/releases/download/v#{version}/hermes_#{version}_darwin_all.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
   end
   on_linux do
     on_arm do
-      sha256 "a71649d068468d0b3ae74cb70cc6ebcb830bbc655b02cd86949a0aaeef689bdc"
+      sha256 "89fec6fc8b47a0fa91ce4353908269c32288f5086bb75f118b81cea7f89d0051"
       url "https://github.com/nimbox/hermes/releases/download/v#{version}/hermes_#{version}_linux_arm64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
     on_intel do
-      sha256 "9c7956ee6d82365395117955e8edebfb640d32988a166f0e832d89adce9550ed"
+      sha256 "49ef50f200b36fd791d07f356db713131000038986e98f97ea286205e02a48fe"
       url "https://github.com/nimbox/hermes/releases/download/v#{version}/hermes_#{version}_linux_amd64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
