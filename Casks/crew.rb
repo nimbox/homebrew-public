@@ -2,21 +2,21 @@
 cask "crew" do
   require_relative "../lib/private_strategy"
 
-  version "0.3.2"
+  version "0.3.3"
 
   on_macos do
-    sha256 "d4e01031cb294713acebbcb5829ad6b0c47bed207c19611b5870a0edcf9058e4"
+    sha256 "d020edbee69f8c526aeadef7c2485c54ea2b5fcf30fad0ee979a7fdff544434d"
     url "https://github.com/nimbox/crew/releases/download/v#{version}/crew_#{version}_darwin_all.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
   end
   on_linux do
     on_arm do
-      sha256 "7ecab7354fe6a8f7329bc403e3e5c92870d6e8ff3d8e7b3983c2caf0a1200980"
+      sha256 "345826dacc350a771529c50d69aea927e0deee458a86fc4a32909d4b0e436d93"
       url "https://github.com/nimbox/crew/releases/download/v#{version}/crew_#{version}_linux_arm64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
     on_intel do
-      sha256 "fb92e0ed3229072a89f815b64bb102f03ede2ac9f2ccef1711a3a6dd7032bb11"
+      sha256 "e462fccc180edb2e8430b708f9e637c530bb2a47e526965bd1521be5f2c3bb0f"
       url "https://github.com/nimbox/crew/releases/download/v#{version}/crew_#{version}_linux_amd64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
