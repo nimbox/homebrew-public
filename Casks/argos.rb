@@ -2,21 +2,21 @@
 cask "argos" do
   require_relative "../lib/private_strategy"
 
-  version "0.2.0"
+  version "0.2.1"
 
   on_macos do
-    sha256 "de92dc173dc721fb6636e5e972729167dd638654c3828135ab373aa15dfd6b6d"
+    sha256 "3edd4596d4798e0c9acc32ddf313f7b88730344c94752595856870444fdedf2a"
     url "https://github.com/nimbox/argos/releases/download/v#{version}/argos_#{version}_darwin_all.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
   end
   on_linux do
     on_arm do
-      sha256 "34e90f04bf0c8411a199aa3a752223e733aa6d35efe1b15fa12558fdbd2f6366"
+      sha256 "6a8aaef657d1590c3fb85204c4384a06e190be597c605a64a3a807758abe063a"
       url "https://github.com/nimbox/argos/releases/download/v#{version}/argos_#{version}_linux_arm64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
     on_intel do
-      sha256 "59702225b41744fa2a034d211b9d739dccebdb731597cf0c0719727a40d4eeda"
+      sha256 "2a809dafb8136b836fffe0ed7a756947e06fa14a3bbb014ea353010b6ec8df67"
       url "https://github.com/nimbox/argos/releases/download/v#{version}/argos_#{version}_linux_amd64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
