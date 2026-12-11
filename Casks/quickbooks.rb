@@ -2,21 +2,21 @@
 cask "quickbooks" do
   require_relative "../lib/private_strategy"
 
-  version "0.1.4"
+  version "0.1.5"
 
   on_macos do
-    sha256 "63d91a3b3b9022637291999f4cd75300ad1460d0b4670f1307535c142ce0cba4"
+    sha256 "64142e6a4e79ec148195f48e508f051cde979b4d2209807d52796651b7cc6b96"
     url "https://github.com/nimbox/quickbooks/releases/download/v#{version}/quickbooks_#{version}_darwin_all.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
   end
   on_linux do
     on_arm do
-      sha256 "fd6c2d96b7780a4362ab4eaba2a649393bd87150807105231cd3eb6d8d198748"
+      sha256 "a4b0152b47ca959d12959c68ee115e9b6e4ca298c4d2f95f0c1d2a4d37fad1da"
       url "https://github.com/nimbox/quickbooks/releases/download/v#{version}/quickbooks_#{version}_linux_arm64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
     on_intel do
-      sha256 "31e2657498df705f5c411e1175536824f79ef130ebb69171025533f1794af841"
+      sha256 "67e2ea31e1d1258fed9e3b4d279ec1242108c4bd35456c4e25429a5b063e8f12"
       url "https://github.com/nimbox/quickbooks/releases/download/v#{version}/quickbooks_#{version}_linux_amd64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
