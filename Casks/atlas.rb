@@ -2,21 +2,21 @@
 cask "atlas" do
   require_relative "../lib/private_strategy"
 
-  version "0.14.2"
+  version "0.14.3"
 
   on_macos do
-    sha256 "5f544fc7bf3d750854b3d0c345ffc275d430c9c951c09af404a807093a201484"
+    sha256 "63d1e9f4e89ab6fa60960298ceb3957c700d7dc6f0f1a17de19e9252a973a55d"
     url "https://github.com/nimbox/atlas/releases/download/v#{version}/atlas_#{version}_darwin_all.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
   end
   on_linux do
     on_arm do
-      sha256 "c7dbdc9b54863fdcaffe2ea3814600fdbb8d2d96b40fb32e0ca25f845086197a"
+      sha256 "58f02a4316e4233adec797a4e3103aecce12785a88810413b174b73e11af737f"
       url "https://github.com/nimbox/atlas/releases/download/v#{version}/atlas_#{version}_linux_arm64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
     on_intel do
-      sha256 "9a9bfd5bed6fe5cef051eec5250c2b795f9617e5adec47491ea045b811458474"
+      sha256 "51fcc3cb5be507d4ce53a366db86368276b8d6d16d2a219e4ce3190bf604872c"
       url "https://github.com/nimbox/atlas/releases/download/v#{version}/atlas_#{version}_linux_amd64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
